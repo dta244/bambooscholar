@@ -3,7 +3,7 @@
     "id": "https://openalex.org/W2104549677",
     "title": "A global reference for human genetic variation",
     "year": 2015,
-    "cited_by_count": 20738,
+    "cited_by_count": 20714,
     "field": "Biochemistry, Genetics and Molecular Biology",
     "authors": [
       {
@@ -43,51 +43,10 @@
     ]
   },
   {
-    "id": "https://openalex.org/W2548000951",
-    "title": "The global burden of women’s cancers: a grand challenge in global health",
-    "year": 2016,
-    "cited_by_count": 15866,
-    "field": "Medicine",
-    "authors": [
-      {
-        "name": "Ophira Ginsburg",
-        "institutions": [
-          "University of Toronto",
-          "World Health Organization",
-          "Women’s College Hospital Research and Innovation Institute"
-        ]
-      },
-      {
-        "name": "Freddie Bray",
-        "institutions": [
-          "Centre international de recherche sur le cancer"
-        ]
-      },
-      {
-        "name": "Michel P. Coleman",
-        "institutions": [
-          "London School of Hygiene & Tropical Medicine"
-        ]
-      },
-      {
-        "name": "Verna D.N.K. Vanderpuye",
-        "institutions": [
-          "Korle Bu Teaching Hospital"
-        ]
-      },
-      {
-        "name": "Alexandru E. Eniu",
-        "institutions": [
-          "Institute of Oncology Prof. Dr. Ion Chiricuta"
-        ]
-      }
-    ]
-  },
-  {
     "id": "https://openalex.org/W2888532099",
     "title": "The Astropy Project: Building an Open-science Project and Status of the v2.0 Core Package *",
     "year": 2018,
-    "cited_by_count": 13109,
+    "cited_by_count": 12942,
     "field": "Computer Science",
     "authors": [
       {
@@ -126,7 +85,7 @@
     "id": "https://openalex.org/W2951464304",
     "title": "UFBoot2: Improving the Ultrafast Bootstrap Approximation",
     "year": 2017,
-    "cited_by_count": 12311,
+    "cited_by_count": 12384,
     "field": "Biochemistry, Genetics and Molecular Biology",
     "authors": [
       {
@@ -170,39 +129,10 @@
     ]
   },
   {
-    "id": "https://openalex.org/W2477872031",
-    "title": "Detection, evaluation, and treatment of high blood cholesterol in adults (Adult Treatment Panel III)",
-    "year": 2002,
-    "cited_by_count": 12225,
-    "field": "Medicine",
-    "authors": [
-      {
-        "name": "Scott M. Grundy",
-        "institutions": []
-      },
-      {
-        "name": "Diane M. Becker",
-        "institutions": []
-      },
-      {
-        "name": "Luther T. Clark",
-        "institutions": []
-      },
-      {
-        "name": "Richard Cooper",
-        "institutions": []
-      },
-      {
-        "name": "Margo A. Denke",
-        "institutions": []
-      }
-    ]
-  },
-  {
     "id": "https://openalex.org/W2131222241",
     "title": "The global distribution and burden of dengue",
     "year": 2013,
-    "cited_by_count": 11817,
+    "cited_by_count": 11866,
     "field": "Medicine",
     "authors": [
       {
@@ -242,17 +172,17 @@
     "id": "https://openalex.org/W2757803490",
     "title": "Advanced capabilities for materials modelling with Q uantum ESPRESSO",
     "year": 2017,
-    "cited_by_count": 11371,
+    "cited_by_count": 11395,
     "field": "Physics and Astronomy",
     "authors": [
       {
-        "name": "P Giannozzi",
+        "name": "Paolo Giannozzi",
         "institutions": [
           "University of Udine"
         ]
       },
       {
-        "name": "O Andreussi",
+        "name": "Oliviero Andreussi",
         "institutions": [
           "École Polytechnique Fédérale de Lausanne",
           "Università della Svizzera italiana"
@@ -280,70 +210,10 @@
     ]
   },
   {
-    "id": "https://openalex.org/W2196906371",
-    "title": "Heart Disease and Stroke Statistics—2016 Update: A Report From the American Heart Association",
-    "year": 2015,
-    "cited_by_count": 8410,
-    "field": "Medicine",
-    "authors": [
-      {
-        "name": "Dariush Mozaffarian",
-        "institutions": []
-      },
-      {
-        "name": "Emelia J. Benjamin",
-        "institutions": []
-      },
-      {
-        "name": "Alan S. Go",
-        "institutions": []
-      },
-      {
-        "name": "Donna K. Arnett",
-        "institutions": []
-      },
-      {
-        "name": "Michael Joseph Blaha",
-        "institutions": []
-      }
-    ]
-  },
-  {
-    "id": "https://openalex.org/W2012154384",
-    "title": "Heart Disease and Stroke Statistics—2012 Update: A Report From the American Heart Association",
-    "year": 2011,
-    "cited_by_count": 8052,
-    "field": "Medicine",
-    "authors": [
-      {
-        "name": "Writing Group Members",
-        "institutions": []
-      },
-      {
-        "name": "Veronique Lee Roger",
-        "institutions": []
-      },
-      {
-        "name": "Alan S. Go",
-        "institutions": [
-          "General Department of Preventive Medicine"
-        ]
-      },
-      {
-        "name": "Donald M. Lloyd‐Jones",
-        "institutions": []
-      },
-      {
-        "name": "Emelia J. Benjamin",
-        "institutions": []
-      }
-    ]
-  },
-  {
     "id": "https://openalex.org/W2098082628",
     "title": "Global, regional, and national incidence, prevalence, and years lived with disability for 301 acute and chronic diseases and injuries in 188 countries, 1990–2013: a systematic analysis for the Global Burden of Disease Study 2013",
     "year": 2015,
-    "cited_by_count": 7785,
+    "cited_by_count": 7815,
     "field": "Medicine",
     "authors": [
       {
@@ -379,10 +249,146 @@
     ]
   },
   {
+    "id": "https://openalex.org/W2196906371",
+    "title": "Heart Disease and Stroke Statistics—2016 Update: A Report From the American Heart Association",
+    "year": 2015,
+    "cited_by_count": 7263,
+    "field": "Medicine",
+    "authors": [
+      {
+        "name": "Dariush Mozaffarian",
+        "institutions": []
+      },
+      {
+        "name": "Emelia J. Benjamin",
+        "institutions": []
+      },
+      {
+        "name": "Alan S. Go",
+        "institutions": []
+      },
+      {
+        "name": "Donna K. Arnett",
+        "institutions": []
+      },
+      {
+        "name": "Michael Joseph Blaha",
+        "institutions": []
+      }
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2548000951",
+    "title": "The global burden of women’s cancers: a grand challenge in global health",
+    "year": 2016,
+    "cited_by_count": 6718,
+    "field": "Medicine",
+    "authors": [
+      {
+        "name": "Ophira Ginsburg",
+        "institutions": [
+          "University of Toronto",
+          "World Health Organization",
+          "Women’s College Hospital Research and Innovation Institute"
+        ]
+      },
+      {
+        "name": "Freddie Bray",
+        "institutions": [
+          "Centre international de recherche sur le cancer"
+        ]
+      },
+      {
+        "name": "Michel P. Coleman",
+        "institutions": [
+          "London School of Hygiene & Tropical Medicine"
+        ]
+      },
+      {
+        "name": "Verna D.N.K. Vanderpuye",
+        "institutions": [
+          "Korle Bu Teaching Hospital"
+        ]
+      },
+      {
+        "name": "Alexandru E. Eniu",
+        "institutions": [
+          "Institute of Oncology Prof. Dr. Ion Chiricuta"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "https://openalex.org/W1970516435",
+    "title": "Heart Disease and Stroke Statistics—2011 Update: A Report From the American Heart Association",
+    "year": 2010,
+    "cited_by_count": 6381,
+    "field": "Medicine",
+    "authors": [
+      {
+        "name": "Veronique Lee Roger",
+        "institutions": []
+      },
+      {
+        "name": "Alan S. Go",
+        "institutions": [
+          "American Heart Association"
+        ]
+      },
+      {
+        "name": "Donald M. Lloyd‐Jones",
+        "institutions": [
+          "General Department of Preventive Medicine"
+        ]
+      },
+      {
+        "name": "Robert J. Adams",
+        "institutions": [
+          "American Heart Association"
+        ]
+      },
+      {
+        "name": "Jarett D. Berry",
+        "institutions": []
+      }
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2012154384",
+    "title": "Heart Disease and Stroke Statistics—2012 Update: A Report From the American Heart Association",
+    "year": 2011,
+    "cited_by_count": 5892,
+    "field": "Medicine",
+    "authors": [
+      {
+        "name": "Writing Group Members",
+        "institutions": []
+      },
+      {
+        "name": "Veronique Lee Roger",
+        "institutions": []
+      },
+      {
+        "name": "Alan S. Go",
+        "institutions": [
+          "General Department of Preventive Medicine"
+        ]
+      },
+      {
+        "name": "Donald M. Lloyd‐Jones",
+        "institutions": []
+      },
+      {
+        "name": "Emelia J. Benjamin",
+        "institutions": []
+      }
+    ]
+  },
+  {
     "id": "https://openalex.org/W2993259418",
     "title": "European Position Paper on Rhinosinusitis and Nasal Polyps 2020",
     "year": 2020,
-    "cited_by_count": 7596,
+    "cited_by_count": 5627,
     "field": "Medicine",
     "authors": [
       {
@@ -425,33 +431,105 @@
     ]
   },
   {
-    "id": "https://openalex.org/W1970516435",
-    "title": "Heart Disease and Stroke Statistics—2011 Update: A Report From the American Heart Association",
-    "year": 2010,
-    "cited_by_count": 7593,
+    "id": "https://openalex.org/W1990869665",
+    "title": "Recent developments in Geant4",
+    "year": 2016,
+    "cited_by_count": 5531,
+    "field": "Physics and Astronomy",
+    "authors": [
+      {
+        "name": "J. Allison",
+        "institutions": [
+          "University of Manchester"
+        ]
+      },
+      {
+        "name": "K. Amako",
+        "institutions": [
+          "High Energy Accelerator Research Organization"
+        ]
+      },
+      {
+        "name": "J. Apostolakis",
+        "institutions": [
+          "European Organization for Nuclear Research"
+        ]
+      },
+      {
+        "name": "Pedro E. Arce",
+        "institutions": [
+          "Universidad Complutense de Madrid",
+          "Centro de Investigaciones Energéticas, Medioambientales y Tecnológicas"
+        ]
+      },
+      {
+        "name": "Makoto Asai",
+        "institutions": [
+          "SLAC National Accelerator Laboratory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2164132449",
+    "title": "Allergic Rhinitis and its Impact on Asthma (ARIA) 2008*",
+    "year": 2008,
+    "cited_by_count": 5484,
     "field": "Medicine",
     "authors": [
+      {
+        "name": "Jean J. Bousquet",
+        "institutions": [
+          "Inserm",
+          "Hôpital Arnaud de Villeneuve"
+        ]
+      },
+      {
+        "name": "N. Khaltaev",
+        "institutions": []
+      },
+      {
+        "name": "Álvaro Augusto Cruz",
+        "institutions": [
+          "Universidade Federal da Bahia"
+        ]
+      },
+      {
+        "name": "Judah A. Denburg",
+        "institutions": [
+          "McMaster University"
+        ]
+      },
+      {
+        "name": "Wytske Johanna Fokkens",
+        "institutions": [
+          "Amsterdam UMC Location University of Amsterdam"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2000949542",
+    "title": "Heart Disease and Stroke Statistics—2014 Update: A Report From the American Heart Association",
+    "year": 2013,
+    "cited_by_count": 5418,
+    "field": "Medicine",
+    "authors": [
+      {
+        "name": "Alan S. Go",
+        "institutions": []
+      },
+      {
+        "name": "Dariush Mozaffarian",
+        "institutions": []
+      },
       {
         "name": "Veronique Lee Roger",
         "institutions": []
       },
       {
-        "name": "Alan S. Go",
-        "institutions": [
-          "American Heart Association"
-        ]
-      },
-      {
-        "name": "Donald M. Lloyd‐Jones",
-        "institutions": [
-          "General Department of Preventive Medicine"
-        ]
-      },
-      {
-        "name": "Robert J. Adams",
-        "institutions": [
-          "American Heart Association"
-        ]
+        "name": "Emelia J. Benjamin",
+        "institutions": []
       },
       {
         "name": "Jarett D. Berry",
@@ -460,39 +538,10 @@
     ]
   },
   {
-    "id": "https://openalex.org/W2019071303",
-    "title": "2013 ACC/AHA Guideline on the Treatment of Blood Cholesterol to Reduce Atherosclerotic Cardiovascular Risk in Adults: A Report of the American College of Cardiology/American Heart Association Task Force on Practice Guidelines",
-    "year": 2013,
-    "cited_by_count": 7582,
-    "field": "Medicine",
-    "authors": [
-      {
-        "name": "Neil J. Stone",
-        "institutions": []
-      },
-      {
-        "name": "Jennifer G. Robinson",
-        "institutions": []
-      },
-      {
-        "name": "Alice Hinda Lichtenstein",
-        "institutions": []
-      },
-      {
-        "name": "C. Noel Bairey Merz",
-        "institutions": []
-      },
-      {
-        "name": "Conrad B. Blum",
-        "institutions": []
-      }
-    ]
-  },
-  {
     "id": "https://openalex.org/W2560322684",
     "title": "Global, Regional, and National Cancer Incidence, Mortality, Years of Life Lost, Years Lived With Disability, and Disability-Adjusted Life-years for 32 Cancer Groups, 1990 to 2015: A Systematic Analysis for the Global Burden of Disease Study",
     "year": 2016,
-    "cited_by_count": 6917,
+    "cited_by_count": 4634,
     "field": "Medicine",
     "authors": [
       {
@@ -531,181 +580,10 @@
     ]
   },
   {
-    "id": "https://openalex.org/W2614781785",
-    "title": "Heart Disease and Stroke Statistics—2010 Update: A Report From the American Heart Association",
-    "year": 2009,
-    "cited_by_count": 6344,
-    "field": "Medicine",
-    "authors": [
-      {
-        "name": "WRITING GROUP MEMBERS",
-        "institutions": [
-          "General Department of Preventive Medicine"
-        ]
-      },
-      {
-        "name": "Donald M. Lloyd‐Jones",
-        "institutions": []
-      },
-      {
-        "name": "Robert J. Adams",
-        "institutions": []
-      },
-      {
-        "name": "Todd M. Brown",
-        "institutions": [
-          "General Department of Preventive Medicine"
-        ]
-      },
-      {
-        "name": "Mercedes R. Carnethon",
-        "institutions": []
-      }
-    ]
-  },
-  {
-    "id": "https://openalex.org/W2000949542",
-    "title": "Heart Disease and Stroke Statistics—2014 Update: A Report From the American Heart Association",
-    "year": 2013,
-    "cited_by_count": 6220,
-    "field": "Medicine",
-    "authors": [
-      {
-        "name": "Alan S. Go",
-        "institutions": []
-      },
-      {
-        "name": "Dariush Mozaffarian",
-        "institutions": []
-      },
-      {
-        "name": "Veronique Lee Roger",
-        "institutions": []
-      },
-      {
-        "name": "Emelia J. Benjamin",
-        "institutions": []
-      },
-      {
-        "name": "Jarett D. Berry",
-        "institutions": []
-      }
-    ]
-  },
-  {
-    "id": "https://openalex.org/W2164132449",
-    "title": "Allergic Rhinitis and its Impact on Asthma (ARIA) 2008*",
-    "year": 2008,
-    "cited_by_count": 5662,
-    "field": "Medicine",
-    "authors": [
-      {
-        "name": "Jean J. Bousquet",
-        "institutions": [
-          "Inserm",
-          "Hôpital Arnaud de Villeneuve"
-        ]
-      },
-      {
-        "name": "N. Khaltaev",
-        "institutions": []
-      },
-      {
-        "name": "Álvaro Augusto Cruz",
-        "institutions": [
-          "Universidade Federal da Bahia"
-        ]
-      },
-      {
-        "name": "Judah A. Denburg",
-        "institutions": [
-          "McMaster University"
-        ]
-      },
-      {
-        "name": "Wytske Johanna Fokkens",
-        "institutions": [
-          "Amsterdam UMC Location University of Amsterdam"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "https://openalex.org/W1990869665",
-    "title": "Recent developments in Geant4",
-    "year": 2016,
-    "cited_by_count": 5498,
-    "field": "Physics and Astronomy",
-    "authors": [
-      {
-        "name": "J. Allison",
-        "institutions": [
-          "University of Manchester"
-        ]
-      },
-      {
-        "name": "K. Amako",
-        "institutions": [
-          "High Energy Accelerator Research Organization"
-        ]
-      },
-      {
-        "name": "J. Apostolakis",
-        "institutions": [
-          "European Organization for Nuclear Research"
-        ]
-      },
-      {
-        "name": "Pedro E. Arce",
-        "institutions": [
-          "Universidad Complutense de Madrid",
-          "Centro de Investigaciones Energéticas, Medioambientales y Tecnológicas"
-        ]
-      },
-      {
-        "name": "Makoto Asai",
-        "institutions": [
-          "SLAC National Accelerator Laboratory"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "https://openalex.org/W2168536722",
-    "title": "2013 ACC/AHA Guideline on the Assessment of Cardiovascular Risk",
-    "year": 2013,
-    "cited_by_count": 5342,
-    "field": "Medicine",
-    "authors": [
-      {
-        "name": "David Calvin Goff",
-        "institutions": []
-      },
-      {
-        "name": "Donald M. Lloyd‐Jones",
-        "institutions": [
-          "General Department of Preventive Medicine"
-        ]
-      },
-      {
-        "name": "Glen C. Bennett",
-        "institutions": []
-      },
-      {
-        "name": "Sean Coady",
-        "institutions": []
-      },
-      {
-        "name": "Ralph B. D’Agostino",
-        "institutions": []
-      }
-    ]
-  },
-  {
     "id": "https://openalex.org/W2275877493",
     "title": "Comprehensive genomic characterization of squamous cell lung cancers",
     "year": 2012,
-    "cited_by_count": 4410,
+    "cited_by_count": 4373,
     "field": "Medicine",
     "authors": [
       {
@@ -752,10 +630,39 @@
     ]
   },
   {
+    "id": "https://openalex.org/W2019071303",
+    "title": "2013 ACC/AHA Guideline on the Treatment of Blood Cholesterol to Reduce Atherosclerotic Cardiovascular Risk in Adults: A Report of the American College of Cardiology/American Heart Association Task Force on Practice Guidelines",
+    "year": 2013,
+    "cited_by_count": 4301,
+    "field": "Medicine",
+    "authors": [
+      {
+        "name": "Neil J. Stone",
+        "institutions": []
+      },
+      {
+        "name": "Jennifer G. Robinson",
+        "institutions": []
+      },
+      {
+        "name": "Alice Hinda Lichtenstein",
+        "institutions": []
+      },
+      {
+        "name": "C. Noel Bairey Merz",
+        "institutions": []
+      },
+      {
+        "name": "Conrad B. Blum",
+        "institutions": []
+      }
+    ]
+  },
+  {
     "id": "https://openalex.org/W2145840889",
     "title": "Global diversity and geography of soil fungi",
     "year": 2014,
-    "cited_by_count": 4273,
+    "cited_by_count": 4288,
     "field": "Agricultural and Biological Sciences",
     "authors": [
       {
@@ -796,7 +703,7 @@
     "id": "https://openalex.org/W3110220146",
     "title": "Causes of blindness and vision impairment in 2020 and trends over 30 years, and prevalence of avoidable blindness in relation to VISION 2020: the Right to Sight: an analysis for the Global Burden of Disease Study",
     "year": 2020,
-    "cited_by_count": 4211,
+    "cited_by_count": 4251,
     "field": "Medicine",
     "authors": [
       {
@@ -832,10 +739,43 @@
     ]
   },
   {
+    "id": "https://openalex.org/W2614781785",
+    "title": "Heart Disease and Stroke Statistics—2010 Update: A Report From the American Heart Association",
+    "year": 2009,
+    "cited_by_count": 4199,
+    "field": "Medicine",
+    "authors": [
+      {
+        "name": "WRITING GROUP MEMBERS",
+        "institutions": [
+          "General Department of Preventive Medicine"
+        ]
+      },
+      {
+        "name": "Donald M. Lloyd‐Jones",
+        "institutions": []
+      },
+      {
+        "name": "Robert J. Adams",
+        "institutions": []
+      },
+      {
+        "name": "Todd M. Brown",
+        "institutions": [
+          "General Department of Preventive Medicine"
+        ]
+      },
+      {
+        "name": "Mercedes R. Carnethon",
+        "institutions": []
+      }
+    ]
+  },
+  {
     "id": "https://openalex.org/W1458577565",
     "title": "A review of recent developments in natural fibre composites and their mechanical performance",
     "year": 2015,
-    "cited_by_count": 4076,
+    "cited_by_count": 4127,
     "field": "Materials Science",
     "authors": [
       {
@@ -863,51 +803,14 @@
     ]
   },
   {
-    "id": "https://openalex.org/W2130483595",
-    "title": "Forecasting the Future of Cardiovascular Disease in the United States: A Policy Statement From the American Heart Association",
-    "year": 2011,
-    "cited_by_count": 3702,
-    "field": "Medicine",
-    "authors": [
-      {
-        "name": "Paul A. Heidenreich",
-        "institutions": [
-          "American Heart Association"
-        ]
-      },
-      {
-        "name": "Justin G. Trogdon",
-        "institutions": []
-      },
-      {
-        "name": "Olga Khavjou",
-        "institutions": [
-          "American Heart Association"
-        ]
-      },
-      {
-        "name": "Javed Butler",
-        "institutions": [
-          "American Heart Association"
-        ]
-      },
-      {
-        "name": "Kathleen Dracup",
-        "institutions": [
-          "American Heart Association"
-        ]
-      }
-    ]
-  },
-  {
     "id": "https://openalex.org/W2901519529",
     "title": "Global, regional, and national burden of Parkinson's disease, 1990–2016: a systematic analysis for the Global Burden of Disease Study 2016",
     "year": 2018,
-    "cited_by_count": 3611,
+    "cited_by_count": 3691,
     "field": "Medicine",
     "authors": [
       {
-        "name": "E. Ray Dorsey",
+        "name": "Earl Ray Dorsey",
         "institutions": [
           "University of Rochester"
         ]
@@ -946,6 +849,108 @@
           "LAQV Requimte",
           "University of Bari Aldo Moro",
           "National University of Malaysia"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2130483595",
+    "title": "Forecasting the Future of Cardiovascular Disease in the United States: A Policy Statement From the American Heart Association",
+    "year": 2011,
+    "cited_by_count": 3645,
+    "field": "Medicine",
+    "authors": [
+      {
+        "name": "Paul A. Heidenreich",
+        "institutions": [
+          "American Heart Association"
+        ]
+      },
+      {
+        "name": "Justin G. Trogdon",
+        "institutions": []
+      },
+      {
+        "name": "Olga Khavjou",
+        "institutions": [
+          "American Heart Association"
+        ]
+      },
+      {
+        "name": "Javed Butler",
+        "institutions": [
+          "American Heart Association"
+        ]
+      },
+      {
+        "name": "Kathleen Dracup",
+        "institutions": [
+          "American Heart Association"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "https://openalex.org/W3006419170",
+    "title": "The COVID‐19 epidemic",
+    "year": 2020,
+    "cited_by_count": 3557,
+    "field": "Medicine",
+    "authors": [
+      {
+        "name": "Thirumalaisamy Palanichamy Velavan",
+        "institutions": [
+          "Duy Tan University",
+          "Universitätsklinikum Tübingen",
+          "Vietnamese - German Center of Excellence in Medical Research"
+        ]
+      },
+      {
+        "name": "Christian G. Meyer",
+        "institutions": [
+          "Duy Tan University",
+          "Universitätsklinikum Tübingen",
+          "Vietnamese - German Center of Excellence in Medical Research"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "https://openalex.org/W2139256870",
+    "title": "Transport and release of chemicals from plastics to the environment and to wildlife",
+    "year": 2009,
+    "cited_by_count": 3491,
+    "field": "Environmental Science",
+    "authors": [
+      {
+        "name": "Emma L. Teuten",
+        "institutions": [
+          "University of Plymouth",
+          "University of Edinburgh"
+        ]
+      },
+      {
+        "name": "Jovita M. Saquing",
+        "institutions": [
+          "North Carolina State University"
+        ]
+      },
+      {
+        "name": "Detlef R.U. Knappe",
+        "institutions": [
+          "North Carolina State University"
+        ]
+      },
+      {
+        "name": "Morton A. Barlaz",
+        "institutions": [
+          "North Carolina State University"
+        ]
+      },
+      {
+        "name": "Susanne Jonsson",
+        "institutions": [
+          "Linköping University"
         ]
       }
     ]

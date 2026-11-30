@@ -5,31 +5,31 @@
     {
       "field_id": "https://openalex.org/fields/27",
       "field_name": "Medicine",
-      "paper_count": 9765
+      "paper_count": 9791
     },
     {
       "field_id": "https://openalex.org/fields/35",
       "field_name": "Dentistry",
-      "paper_count": 465
+      "paper_count": 469
     },
     {
       "field_id": "https://openalex.org/fields/13",
       "field_name": "Biochemistry, Genetics and Molecular Biology",
-      "paper_count": 354
+      "paper_count": 352
     },
     {
       "field_id": "https://openalex.org/fields/36",
       "field_name": "Health Professions",
-      "paper_count": 348
-    },
-    {
-      "field_id": "https://openalex.org/fields/32",
-      "field_name": "Psychology",
-      "paper_count": 328
+      "paper_count": 350
     },
     {
       "field_id": "https://openalex.org/fields/33",
       "field_name": "Social Sciences",
+      "paper_count": 324
+    },
+    {
+      "field_id": "https://openalex.org/fields/32",
+      "field_name": "Psychology",
       "paper_count": 323
     },
     {
@@ -40,7 +40,7 @@
     {
       "field_id": "https://openalex.org/fields/24",
       "field_name": "Immunology and Microbiology",
-      "paper_count": 241
+      "paper_count": 242
     },
     {
       "field_id": "https://openalex.org/fields/11",
@@ -60,7 +60,7 @@
     {
       "field_id": "https://openalex.org/fields/23",
       "field_name": "Environmental Science",
-      "paper_count": 76
+      "paper_count": 75
     },
     {
       "field_id": "https://openalex.org/fields/20",
@@ -70,12 +70,12 @@
     {
       "field_id": "https://openalex.org/fields/17",
       "field_name": "Computer Science",
-      "paper_count": 57
+      "paper_count": 59
     },
     {
       "field_id": "https://openalex.org/fields/22",
       "field_name": "Engineering",
-      "paper_count": 43
+      "paper_count": 49
     },
     {
       "field_id": "https://openalex.org/fields/25",
@@ -88,19 +88,19 @@
       "paper_count": 32
     },
     {
-      "field_id": "https://openalex.org/fields/18",
-      "field_name": "Decision Sciences",
-      "paper_count": 14
-    },
-    {
       "field_id": "https://openalex.org/fields/14",
       "field_name": "Business, Management and Accounting",
       "paper_count": 13
     },
     {
+      "field_id": "https://openalex.org/fields/18",
+      "field_name": "Decision Sciences",
+      "paper_count": 13
+    },
+    {
       "field_id": "https://openalex.org/fields/16",
       "field_name": "Chemistry",
-      "paper_count": 11
+      "paper_count": 12
     },
     {
       "field_id": "https://openalex.org/fields/12",

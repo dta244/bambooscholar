@@ -1,9 +1,9 @@
 {
-  "total_papers": 327181,
-  "total_citations": 44475202,
+  "total_papers": 329147,
+  "total_citations": 43286961,
   "current_year": 2026,
-  "current_year_papers": 49363,
-  "avg_citations_per_paper": 135.93,
-  "last_updated": "2026-11-23",
+  "current_year_papers": 50781,
+  "avg_citations_per_paper": 131.51,
+  "last_updated": "2026-11-30",
   "data_source": "OpenAlex"
 }

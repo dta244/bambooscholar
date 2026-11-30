@@ -1,170 +1,170 @@
 [
   {
     "year": 2000,
-    "paper_count": 414,
-    "total_citations": 16829,
-    "avg_citations": 40.65
+    "paper_count": 409,
+    "total_citations": 16014,
+    "avg_citations": 39.15
   },
   {
     "year": 2001,
-    "paper_count": 509,
-    "total_citations": 21081,
-    "avg_citations": 41.42
+    "paper_count": 507,
+    "total_citations": 20831,
+    "avg_citations": 41.09
   },
   {
     "year": 2002,
-    "paper_count": 574,
-    "total_citations": 32272,
-    "avg_citations": 56.22
+    "paper_count": 573,
+    "total_citations": 20350,
+    "avg_citations": 35.51
   },
   {
     "year": 2003,
-    "paper_count": 725,
-    "total_citations": 23955,
-    "avg_citations": 33.04
+    "paper_count": 726,
+    "total_citations": 23397,
+    "avg_citations": 32.23
   },
   {
     "year": 2004,
-    "paper_count": 709,
-    "total_citations": 27902,
-    "avg_citations": 39.35
+    "paper_count": 716,
+    "total_citations": 27596,
+    "avg_citations": 38.54
   },
   {
     "year": 2005,
-    "paper_count": 875,
-    "total_citations": 35474,
-    "avg_citations": 40.54
+    "paper_count": 882,
+    "total_citations": 34607,
+    "avg_citations": 39.24
   },
   {
     "year": 2006,
-    "paper_count": 1098,
-    "total_citations": 57113,
-    "avg_citations": 52.02
+    "paper_count": 1104,
+    "total_citations": 56034,
+    "avg_citations": 50.76
   },
   {
     "year": 2007,
-    "paper_count": 1241,
-    "total_citations": 44204,
-    "avg_citations": 35.62
+    "paper_count": 1248,
+    "total_citations": 42888,
+    "avg_citations": 34.37
   },
   {
     "year": 2008,
-    "paper_count": 1633,
-    "total_citations": 58495,
-    "avg_citations": 35.82
+    "paper_count": 1635,
+    "total_citations": 56991,
+    "avg_citations": 34.86
   },
   {
     "year": 2009,
-    "paper_count": 2028,
-    "total_citations": 69100,
-    "avg_citations": 34.07
+    "paper_count": 2041,
+    "total_citations": 65994,
+    "avg_citations": 32.33
   },
   {
     "year": 2010,
-    "paper_count": 2303,
-    "total_citations": 87947,
-    "avg_citations": 38.19
+    "paper_count": 2307,
+    "total_citations": 85646,
+    "avg_citations": 37.12
   },
   {
     "year": 2011,
-    "paper_count": 3042,
-    "total_citations": 100585,
-    "avg_citations": 33.07
+    "paper_count": 3050,
+    "total_citations": 96963,
+    "avg_citations": 31.79
   },
   {
     "year": 2012,
-    "paper_count": 3863,
-    "total_citations": 105995,
-    "avg_citations": 27.44
+    "paper_count": 3872,
+    "total_citations": 104459,
+    "avg_citations": 26.98
   },
   {
     "year": 2013,
     "paper_count": 4758,
-    "total_citations": 148011,
-    "avg_citations": 31.11
+    "total_citations": 140067,
+    "avg_citations": 29.44
   },
   {
     "year": 2014,
-    "paper_count": 5701,
-    "total_citations": 163529,
-    "avg_citations": 28.68
+    "paper_count": 5709,
+    "total_citations": 160708,
+    "avg_citations": 28.15
   },
   {
     "year": 2015,
-    "paper_count": 6135,
-    "total_citations": 236087,
-    "avg_citations": 38.48
+    "paper_count": 6127,
+    "total_citations": 232365,
+    "avg_citations": 37.92
   },
   {
     "year": 2016,
-    "paper_count": 7966,
-    "total_citations": 344054,
-    "avg_citations": 43.19
+    "paper_count": 7965,
+    "total_citations": 326428,
+    "avg_citations": 40.98
   },
   {
     "year": 2017,
     "paper_count": 9345,
-    "total_citations": 440270,
-    "avg_citations": 47.11
+    "total_citations": 442237,
+    "avg_citations": 47.32
   },
   {
     "year": 2018,
-    "paper_count": 11952,
-    "total_citations": 707474,
-    "avg_citations": 59.19
+    "paper_count": 11970,
+    "total_citations": 712937,
+    "avg_citations": 59.56
   },
   {
     "year": 2019,
-    "paper_count": 16603,
-    "total_citations": 1275840,
-    "avg_citations": 76.84
+    "paper_count": 16611,
+    "total_citations": 1240957,
+    "avg_citations": 74.71
   },
   {
     "year": 2020,
-    "paper_count": 23719,
-    "total_citations": 2523900,
-    "avg_citations": 106.41
+    "paper_count": 23724,
+    "total_citations": 2432426,
+    "avg_citations": 102.53
   },
   {
     "year": 2021,
-    "paper_count": 26232,
-    "total_citations": 1883929,
-    "avg_citations": 71.82
+    "paper_count": 26367,
+    "total_citations": 1852735,
+    "avg_citations": 70.27
   },
   {
     "year": 2022,
-    "paper_count": 28659,
-    "total_citations": 1516290,
-    "avg_citations": 52.91
+    "paper_count": 28767,
+    "total_citations": 1483140,
+    "avg_citations": 51.56
   },
   {
     "year": 2023,
-    "paper_count": 32563,
-    "total_citations": 1388675,
-    "avg_citations": 42.65
+    "paper_count": 32590,
+    "total_citations": 1361760,
+    "avg_citations": 41.78
   },
   {
     "year": 2024,
-    "paper_count": 37403,
-    "total_citations": 1146962,
-    "avg_citations": 30.66
+    "paper_count": 37445,
+    "total_citations": 1123050,
+    "avg_citations": 29.99
   },
   {
     "year": 2025,
-    "paper_count": 44220,
-    "total_citations": 798737,
-    "avg_citations": 18.06
+    "paper_count": 44369,
+    "total_citations": 809645,
+    "avg_citations": 18.25
   },
   {
     "year": 2026,
-    "paper_count": 49363,
-    "total_citations": 231946,
-    "avg_citations": 4.7
+    "paper_count": 50781,
+    "total_citations": 255499,
+    "avg_citations": 5.03
   },
   {
     "year": 2027,
-    "paper_count": 17,
+    "paper_count": 25,
     "total_citations": 2,
-    "avg_citations": 0.12
+    "avg_citations": 0.08
   }
 ]
